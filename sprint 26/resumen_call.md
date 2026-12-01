@@ -29,7 +29,7 @@
 ## Próximos pasos (sprint 26)
 
 - [ ] Preparar la presentación del prototipo para el jueves 3/12.
-- [ ] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos.
+- [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`).
 - [ ] Marcar en el Overleaf qué requisitos del alcance cubre la PoC y avisarle a Daniel.
 - [ ] Empezar a definir a quién convocar para la validación.
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
