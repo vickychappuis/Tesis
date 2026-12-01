@@ -318,7 +318,7 @@
 - Foco acordado (call del 26/11): presentación del prototipo para el jueves 3/12 y elegir uno o dos proyectos de la memoria organizacional como caso de validación
 - Plan de validación con los ajustes de Daniel (`sprint 26/PLAN_VALIDACION.md`): reunión simulada de unos 15 minutos por persona, 6 a 10 participantes, cuatro casos y encuesta de aceptación (TAM)
 - Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida y acta de la sesión)
-- Proyectos candidatos de la memoria organizacional (`sprint 26/CANDIDATOS_MEMORIA.md`): seis grupos leídos; se recomiendan la Librería del CEI (2008) y la droguería con pedidos web de farmacias (2013), los dos con dos grupos para el mismo cliente
+- Proyectos candidatos de la memoria organizacional (`sprint 26/CANDIDATOS_MEMORIA.md`): diez grupos leídos de 2008 a 2017 y revisión con cinco revisores; se propone la Librería del centro de estudiantes (2008) si reemplaza a la biblioteca y la droguería con pedidos web (2013) si se suma como segundo caso; tercera opción, atención y reservas al público (2016)
 - Pendiente del sprint 25: incorporar al Overleaf el feedback de Daniel y sumar Claude Meetings como trabajo relacionado; sin apuro
 - Overleaf: requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
 - Prototipo: toda decisión se puede deshacer durante la sesión, también en el uso directo de la web
