@@ -13,7 +13,7 @@ Fuente: [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis
 
 - **Si reemplaza a la biblioteca:** Librería del Centro de Estudiantes de Ingeniería (2008, grupo 8). Es el dominio más parecido y tiene todos los tipos de documento.
 - **Si se suma como segundo caso:** Droguería, pedidos web de farmacias (2013, grupo 10). Es un dominio distinto y sus actas atribuyen cada pedido al cliente.
-- **Reserva:** Obras y mantenimiento edilicio (2005, grupo 2). Tiene las actas más detalladas, pero no se publicó su especificación.
+- **Reserva:** Obras y mantenimiento edilicio (2005, grupo 2). Tiene el registro más completo (18 actas y ocho versiones de la especificación) y las actas más detalladas. Su especificación todavía no se leyó.
 - **Un solo grupo por caso:** los pedidos nuevos de un grupo ya figuran en la documentación del otro, y dejarían de ser nuevos.
 - **Sumar un segundo caso** lleva la sesión de 15 a unos 30 minutos, y el plan de validación habla de un caso ficticio: habría que ajustarlo.
 
@@ -25,7 +25,7 @@ Los cuatro casos son los del plan de validación: contradicción, regla ya acord
 |---|---|---|---|---|
 | **Librería del centro de estudiantes** | 2008, grupo 8 | Alto | Especificación, alcance, glosario, 5 actas | Sí |
 | **Droguería, pedidos web** | 2013, grupo 10 | Alto | Especificación, glosario, 6 actas; sin alcance | Sí |
-| Obras y mantenimiento edilicio | 2005, grupo 2 | Medio | 18 actas y alcance; sin especificación | Tres de cuatro |
+| Obras y mantenimiento edilicio | 2005, grupo 2 | Medio | Especificación, alcance, glosario, casos de uso, 18 actas | Tres de cuatro, con la especificación sin leer |
 | Agenda y presupuestos para oficios | 2012, grupo 7 | Medio | Especificación, alcance, 3 actas | Con reparos |
 | Atención y reservas al público | 2016, grupo 2 | Medio | Especificación, alcance, glosario, 9 actas | Con ejemplos débiles |
 | Gestión de farmacias | 2014, grupo 4 | Medio | Especificación, alcance, 4 de 12 actas | Con reparos |
@@ -75,7 +75,7 @@ Las farmacias clientes de una droguería hacen sus pedidos por internet en vez d
 
 ## Otras opciones
 
-- **Obras y mantenimiento edilicio (2005, grupo 2):** pedidos de arreglo que se convierten en órdenes de trabajo. Las actas atribuyen al cliente cada cambio de opinión. Ejemplo: "El cliente nos recordó que los días feriados no deben ser tenidos en cuenta para las órdenes de trabajo planificadas", contra lo acordado antes: "sin ser necesario controlar si son días hábiles o no". Convendría usar seis de las 18 actas. Falta la especificación y el vocabulario es administrativo.
+- **Obras y mantenimiento edilicio (2005, grupo 2):** pedidos de arreglo que se convierten en órdenes de trabajo. Las actas atribuyen al cliente cada cambio de opinión. Ejemplo: "El cliente nos recordó que los días feriados no deben ser tenidos en cuenta para las órdenes de trabajo planificadas", contra lo acordado antes: "sin ser necesario controlar si son días hábiles o no". Convendría usar seis de las 18 actas. La especificación está publicada y todavía no se leyó; el vocabulario es administrativo.
 - **Agenda y presupuestos para oficios (2012, grupo 7):** actas que atribuyen bien y especificación en reglas cortas. Ejemplo: "El cliente solicita que se le quite la opción al usuario de que pueda cancelar el envió de la notificación." El cliente es una empresa de software que imagina el producto, no el negocio que lo usa.
 - **Atención y reservas al público (2016, grupo 2):** números, llamado y puestos de una oficina pública. Buena parte de lo que plantea el cliente es de sistemas, y los ejemplos disponibles son respuestas a preguntas del equipo.
 - **Gestión de farmacias (2014, grupo 4):** mismo cliente que la droguería. Se publicaron 4 de las 12 actas y hay que explicar precios, recetas y comprobantes.
