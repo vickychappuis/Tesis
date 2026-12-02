@@ -30,7 +30,8 @@
 
 - [ ] Preparar la presentación del prototipo para el jueves 3/12.
 - [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`).
-- [ ] Marcar en el Overleaf qué requisitos del alcance cubre la PoC y avisarle a Daniel.
+- [x] Marcar en el Overleaf qué requisitos del alcance cubre la PoC (27/11).
+- [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
 - [ ] Empezar a definir a quién convocar para la validación.
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
 - [ ] Incorporar al Overleaf el feedback de Daniel (sin apuro).
