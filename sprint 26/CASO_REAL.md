@@ -48,7 +48,7 @@ Temas de requisitos y casos de uso: órdenes de trabajo, planificación, locales
 
 - **Originales cargados (16 archivos):** `sprint 26/caso_real_originales/`. Copia local, no se publica.
 - **Todos los documentos del proyecto (579 archivos):** `sprint 26/caso_real_obras_2005.zip` y `~/studies/casos-reales/obras-2005-g2/`. Copia local, no se publica.
-- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, rama `caso-obras`, copia de trabajo en `~/studies/prototipo-tesis-obras`. Sin pushear.
+- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, rama `caso-obras` (pusheada), copia de trabajo en `~/studies/prototipo-tesis-obras`.
 - **Script de conversión:** `preparacion/obras-2005/` en esa misma rama.
 - **Enunciados de prueba:** `evaluacion/casos.json` en esa misma rama.
 
@@ -102,7 +102,7 @@ No usar en vivo: "Me interesa que el sistema guarde la información de los prove
 
 ## Pendiente
 
-- Pushear la rama `caso-obras` del prototipo. Hay otra sesión trabajando en ese repo.
+- Pasar la rama `caso-obras` del prototipo a `main`. Hay otra sesión trabajando en ese repo.
 - Textos de la interfaz todavía atados a la biblioteca: "Silvia · Directora" como hablante por defecto, tutorial y demo grabada.
 - Pruebas del extractor, de las decisiones y del bot: siguen con frases de la biblioteca.
 - `CLAUDE.md` y `evaluacion/README.md` del prototipo: describen la biblioteca.

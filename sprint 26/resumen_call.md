@@ -40,7 +40,7 @@
 ## Pasa al sprint 27
 
 - [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
-- [ ] Terminar de pasar el prototipo al caso real (`sprint 26/CASO_REAL.md`): la documentación al 19/9/2005 ya está cargada y probada en una rama; falta pushear, los textos de la interfaz y la hoja de contexto para el participante.
+- [ ] Terminar de pasar el prototipo al caso real (`sprint 26/CASO_REAL.md`): la documentación al 19/9/2005 ya está cargada y probada en la rama `caso-obras`; falta pasarla a `main`, los textos de la interfaz y la hoja de contexto para el participante.
 - [ ] Empezar a definir a quién convocar para la validación.
 - [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado del Overleaf.
 - [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
