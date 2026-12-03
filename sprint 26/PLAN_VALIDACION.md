@@ -8,7 +8,7 @@ El prototipo es un bot de Google Meet que contrasta lo discutido en una reunión
 
 Se propone una reunión simulada de aproximadamente 15 minutos por persona, seguida de una encuesta breve. Participarán entre 6 y 10 personas con experiencia en discutir o validar requisitos o reglas de negocio. Cada persona asumirá el rol de usuario de negocio. Un integrante del proyecto moderará como analista y registrará las observaciones.
 
-1. Preparar el caso ficticio, cargar la documentación y fijar por escrito el resultado esperado y el respaldo documental de cada caso. Probar el guion y el funcionamiento del bot antes de las sesiones.
+1. Preparar el caso (el proyecto real descrito en `sprint 26/CASO_REAL.md`), cargar la documentación y fijar por escrito el resultado esperado y el respaldo documental de cada caso. Probar el guion y el funcionamiento del bot antes de las sesiones.
 2. Dar a cada participante la misma consigna y una breve introducción al bot. Ejecutar el guion en el mismo orden y registrar cualquier ayuda adicional que el analista deba prestar.
 3. Al finalizar, guardar el registro de la sesión, aplicar la encuesta y vincular ambos mediante un código de participante.
 
@@ -16,7 +16,7 @@ Se propone una reunión simulada de aproximadamente 15 minutos por persona, segu
 
 | Situación | Resultado esperado |
 |---|---|
-| Contradicción documentada | El bot señala la discrepancia, muestra el respaldo y pide una decisión. Ejemplo: se afirma que el material de referencia nunca se presta, aunque un acta vigente prevé una excepción para docentes. |
+| Contradicción documentada | El bot señala la discrepancia, muestra el respaldo y pide una decisión. Ejemplo: se afirma que los feriados no cuentan para las órdenes de trabajo planificadas, aunque un acta vigente acordó medir la frecuencia en días sin controlar si son hábiles. |
 | Regla ya acordada | El bot evita emitir una alerta de contradicción ante una afirmación compatible con lo documentado. |
 | Pedido nuevo | El bot indica que el pedido no está contemplado y lo distingue de una contradicción. |
 | Enunciado ambiguo | El bot pide una aclaración que el participante puede responder durante la reunión. |
