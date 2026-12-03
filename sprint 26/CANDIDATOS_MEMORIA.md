@@ -6,6 +6,7 @@ Fuente: [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis
 
 - **Elegido el 3/12/2026:** Obras y mantenimiento edilicio (2005, grupo 2).
 - **Reemplaza a la biblioteca** como caso del prototipo.
+- Documentos cargados, guion de la demo y resultados: `sprint 26/CASO_REAL.md`.
 
 ## A decidir
 
@@ -53,7 +54,7 @@ Pedidos de arreglo de una facultad, que llegan por web, correo, teléfono o en p
 | Caso | Lo que plantea el cliente | Lo que estaba documentado |
 |---|---|---|
 | Contradicción | "los días feriados no deben ser tenidos en cuenta para las órdenes de trabajo planificadas" (acta del 27/9) | "la frecuencia se midiera en días sin ser necesario controlar si son días hábiles o no" (acta del 1/9) |
-| Regla ya acordada | "las bajas de datos no son físicas, algo que ya sabíamos y habíamos tenido en cuenta" (acta del 4/10) | "El sistema elimina de forma lógica al local seleccionado" (casos de uso) |
+| Regla ya acordada | "las bajas de datos no son físicas, algo que ya sabíamos y habíamos tenido en cuenta" (acta del 4/10) | "Se permite dar de Baja a un empleado en el sistema sin perder el historial de trabajos que realizo." (especificación del 16/9) |
 | Pedido nuevo | "una orden de trabajo pueda tener asociados archivos correspondientes a manuales, fichas técnicas u otros documentos" (acta del 27/9) | No figura. |
 | Enunciado ambiguo | "las funcionalidades relacionadas con equipamiento le importan mucho como para dejarlas fuera del alcance" (acta del 6/10) | Sin decir cuáles. Se aclaró el 11/10: "no es indispensable manejar el histórico de locales por los que paso un Equipo". |
 
