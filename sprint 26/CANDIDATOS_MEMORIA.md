@@ -5,12 +5,12 @@ Fuente: [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis
 ## Decisión
 
 - **Elegido el 3/12/2026:** Obras y mantenimiento edilicio (2005, grupo 2).
+- **Reemplaza a la biblioteca** como caso del prototipo.
 
 ## A decidir
 
-1. Si reemplaza a la biblioteca o se suma como segundo caso.
-2. Si se suma un proyecto con documentación de otro tipo (historias de usuario).
-3. Si los enunciados de las actas se usan textuales o adaptados a frases dichas por el cliente.
+1. Si se suma un proyecto con documentación de otro tipo (historias de usuario).
+2. Si los enunciados de las actas se usan textuales o adaptados a frases dichas por el cliente.
 
 ## Propuesta
 
