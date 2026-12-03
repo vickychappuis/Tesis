@@ -34,5 +34,12 @@
 - [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
 - [ ] Empezar a definir a quién convocar para la validación.
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
-- [ ] Incorporar al Overleaf el feedback de Daniel (sin apuro).
+- [ ] Incorporar al Overleaf el feedback de Daniel del 24/11 sobre los capítulos 1 a 3 (sin apuro):
+  - [ ] Fusionar las secciones 2.4 y 2.5.
+  - [ ] Ampliar 2.2 con historias de usuario, casos de uso y el tipo de información de una especificación.
+  - [ ] Reencuadrar 3.2 como revisión con lineamientos multivocales: las cinco subpreguntas de la introducción como pregunta inicial y los criterios de la guía de Daniel del 4/6.
 - [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado.
+
+## Pasa al sprint 27
+
+- [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
