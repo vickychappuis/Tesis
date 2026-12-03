@@ -320,7 +320,8 @@
 - Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida y acta de la sesión)
 - Proyectos candidatos de la memoria organizacional (`sprint 26/CANDIDATOS_MEMORIA.md`): 124 grupos de 2004 a 2017 contados por cantidad de documentos y 23 leídos en detalle, con dos rondas de revisión. Criterio: el registro más completo y diverso. Se propone como caso principal obras y mantenimiento edilicio (2005) y, para mostrar que la herramienta se adapta, sumar mascotas perdidas (2016, historias de usuario) o la droguería con pedidos web (2013); la Librería del centro de estudiantes (2008) queda como alternativa más simple
 - Caso real elegido (3/12): obras y mantenimiento edilicio (2005, grupo 2). Todos sus documentos quedaron bajados fuera del repo; muestra de cada tipo de documento: https://claude.ai/artifact/9mzfF3MKzYRRygjTYsxnk5
-- Pendiente del sprint 25: incorporar al Overleaf el feedback de Daniel y sumar Claude Meetings como trabajo relacionado; sin apuro
+- Overleaf (3/12): feedback de Daniel del 24/11 sobre los capítulos 2 y 3. Sección 2.2 con el tipo de información de una especificación y las formas de documentar requisitos; secciones 2.4 y 2.5 fusionadas; sección 3.2 presentada con los lineamientos de una revisión multivocal (Garousi et al., 2019), las cinco subpreguntas como preguntas de la revisión y tabla de criterios. Revisado por 2 chequeadores
+- Pasa al sprint 27: estructurar 3.3 a 3.5 según las subpreguntas y sumar Claude Meetings como trabajo relacionado
 - Overleaf: requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
 - Prototipo: toda decisión se puede deshacer durante la sesión, también en el uso directo de la web
 

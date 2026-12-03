@@ -32,10 +32,10 @@
 - [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`). Elegido el 3/12: obras y mantenimiento edilicio (2005, grupo 2).
 - [x] Marcar en el Overleaf qué requisitos del alcance cubre la PoC (27/11).
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
-- [ ] Incorporar al Overleaf el feedback de Daniel del 24/11 sobre los capítulos 1 a 3 (sin apuro):
-  - [ ] Fusionar las secciones 2.4 y 2.5.
-  - [ ] Ampliar 2.2 con historias de usuario, casos de uso y el tipo de información de una especificación.
-  - [ ] Reencuadrar 3.2 como revisión con lineamientos multivocales: las cinco subpreguntas de la introducción como pregunta inicial y los criterios de la guía de Daniel del 4/6.
+- [x] Incorporar al Overleaf el feedback de Daniel del 24/11 sobre los capítulos 1 a 3 (3/12; la estructura de 3.3 a 3.5 pasa al sprint 27):
+  - [x] Fusionar las secciones 2.4 y 2.5.
+  - [x] Ampliar 2.2 con historias de usuario, casos de uso y el tipo de información de una especificación.
+  - [x] Reencuadrar 3.2 como revisión con lineamientos multivocales: las cinco subpreguntas de la introducción como pregunta inicial y los criterios de la guía de Daniel del 4/6.
 
 ## Pasa al sprint 27
 
