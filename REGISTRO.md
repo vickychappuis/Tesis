@@ -326,5 +326,6 @@
 - Pasa al sprint 27: ver `sprint 26/resumen_call.md`
 - Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
 - Prototipo: toda decisión se puede deshacer durante la sesión, también en el uso directo de la web
+- Prototipo (3/12): el caso de obras quedó en `main` y la biblioteca salió de la interfaz, los prompts, las pruebas y la documentación del repo. Guion de demo de 9 pasos probado de punta a punta (`demo/GUION.md` del prototipo): decisión por voz y acta al cerrar funcionan; decisiones 18 de 18 y extractor 6 de 6 con frases del caso real
 
 ---
