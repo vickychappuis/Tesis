@@ -76,6 +76,7 @@
 
 - Diseño y formalización del **protocolo de la revisión sistemática (SLR)**
 - Guía del SLR: `sprint 7/SLR/Guia_SLR_GenAI_feedback_software.docx`
+- Segunda versión de la guía, enviada por Daniel el 4/6 (criterios para literatura gris y sección de contexto): `sprint 7/SLR/Guia_SLR_GenAI_feedback_v2_4jun.docx`
 - Material metodológico de base: PRISMA 2020 (checklist + flow diagram) y libro de Wohlin sobre experimentación / snowballing (`sprint 7/SLR/material/`)
 - Nota: el backward/forward snowballing se **ejecutó en el sprint 8**, no aquí
 
