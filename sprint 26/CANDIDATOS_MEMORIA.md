@@ -2,12 +2,15 @@
 
 Fuente: [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis/memoria/index.htm) del Proyecto de Ingeniería de Software (Udelar).
 
+## Decisión
+
+- **Elegido el 3/12/2026:** Obras y mantenimiento edilicio (2005, grupo 2).
+
 ## A decidir
 
-1. Qué proyecto se usa como caso.
-2. Si reemplaza a la biblioteca o se suma como segundo caso.
-3. Si se suma un proyecto con documentación de otro tipo (historias de usuario).
-4. Si los enunciados de las actas se usan textuales o adaptados a frases dichas por el cliente.
+1. Si reemplaza a la biblioteca o se suma como segundo caso.
+2. Si se suma un proyecto con documentación de otro tipo (historias de usuario).
+3. Si los enunciados de las actas se usan textuales o adaptados a frases dichas por el cliente.
 
 ## Propuesta
 

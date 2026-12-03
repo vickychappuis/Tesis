@@ -29,7 +29,7 @@
 ## Próximos pasos (sprint 26)
 
 - [ ] Preparar la presentación del prototipo para el jueves 3/12.
-- [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`).
+- [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`). Elegido el 3/12: obras y mantenimiento edilicio (2005, grupo 2).
 - [x] Marcar en el Overleaf qué requisitos del alcance cubre la PoC (27/11).
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
 - [ ] Incorporar al Overleaf el feedback de Daniel del 24/11 sobre los capítulos 1 a 3 (sin apuro):
@@ -40,6 +40,7 @@
 ## Pasa al sprint 27
 
 - [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
+- [ ] Preparar el caso real elegido para el prototipo: documentación anterior a la fecha de corte (19/9/2005), sin nombres de personas, con índice, guion y resultado esperado de cada caso.
 - [ ] Empezar a definir a quién convocar para la validación.
 - [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado del Overleaf.
 - [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
