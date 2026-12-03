@@ -7,9 +7,8 @@ Estado al 3/12/2026.
 - **Obras y mantenimiento edilicio** (Proyecto de Ingeniería de Software, Udelar, 2005, grupo 2).
 - Sistema para la oficina de obras y mantenimiento de una facultad: los pedidos de arreglo llegan por web, correo, teléfono o en persona y se convierten en órdenes de trabajo que se validan, planifican y cierran.
 - Cliente: el administrador de la oficina, presente en las 18 reuniones.
-- Fuente: [material del grupo 2](https://www.fing.edu.uy/inco/cursos/ingsoft/pis/memoria/dvd01/experiencia2005/material05/memoriaOOgrupo2.htm).
 - Reemplaza a la biblioteca como caso del prototipo.
-- Por qué se eligió: `sprint 26/CANDIDATOS_MEMORIA.md`.
+- Por qué se eligió y fuente: `sprint 26/CANDIDATOS_MEMORIA.md`.
 
 ## Fecha de corte
 
@@ -32,7 +31,7 @@ Estado al 3/12/2026.
 | Modelo de dominio | `RQOOMDOG02v14.doc` | v1.4, 9/9 | 1 documento |
 | Glosario | `RQGLOG02v1.8.doc` | v1.8, 13/9 | 1 documento |
 
-Temas de requisitos y casos de uso: órdenes de trabajo, planificación, locales, equipamiento, clientes, empleados, auditorías, productos, contabilidad, pedidos por web y correo, usuarios y permisos, configuración, respaldo y borrado.
+Temas de requisitos y casos de uso: órdenes de trabajo, planificación, locales, equipamiento, clientes, empleados, auditorías, productos, contabilidad, pedidos por web y correo, usuarios y permisos, configuración, respaldo y borrado. Además, requisitos generales, actores y datos configurables.
 
 ## Qué se cambió de los originales
 
@@ -43,18 +42,19 @@ Temas de requisitos y casos de uso: órdenes de trabajo, planificación, locales
 - Productos y stock quedaron, porque el 19/9 seguían dentro del alcance. Salieron recién en octubre.
 - Las actas y el documento de alcance van completos.
 - No se cargaron las pautas de interfaz ni los requisitos del prototipo técnico.
+- El material cubre requisitos, actas, alcance, glosario y casos de uso. No trae tickets ni políticas.
 
 ## Dónde está cada cosa
 
 - **Originales cargados (16 archivos):** `sprint 26/caso_real_originales/`. Copia local, no se publica.
 - **Todos los documentos del proyecto (579 archivos):** `sprint 26/caso_real_obras_2005.zip` y `~/studies/casos-reales/obras-2005-g2/`. Copia local, no se publica.
-- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, rama `caso-obras` (pusheada), copia de trabajo en `~/studies/prototipo-tesis-obras`.
+- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, rama `caso-obras` (subida a GitHub), copia de trabajo en `~/studies/prototipo-tesis-obras`.
 - **Script de conversión:** `preparacion/obras-2005/` en esa misma rama.
 - **Enunciados de prueba:** `evaluacion/casos.json` en esa misma rama.
 
 ## Guion propuesto para la demo
 
-Quien habla es el administrador de la oficina. Todas las frases salen de reuniones reales posteriores al corte.
+Quien habla es el administrador de la oficina. Las frases con origen salen de reuniones reales posteriores al corte.
 
 | # | Caso | Frase | Resultado esperado | Origen |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ No usar en vivo: "Me interesa que el sistema guarde la información de los prove
 | Demora, mediana | 10,1 s | 11,3 s |
 | Demora, percentil 90 | 17,4 s | 17,1 s |
 
-- Con la biblioteca la mediana era de 6 s. La documentación real es unas 30 veces más grande.
+- Con la biblioteca la mediana era de 6 s. La documentación real es unas 16 veces más grande (24.000 palabras contra 1.500).
 - Las reglas ya acordadas responden en 4 a 7 s. Los pedidos nuevos tardan 11 a 21 s.
 - Los pasos 4, 7 y 9 del guion no se probaron con este caso. El paso 7 tampoco tiene resultado esperado fijado.
 
@@ -102,7 +102,8 @@ No usar en vivo: "Me interesa que el sistema guarde la información de los prove
 
 ## Pendiente
 
-- Pasar la rama `caso-obras` del prototipo a `main`. Hay otra sesión trabajando en ese repo.
+- Pasar la rama `caso-obras` del prototipo a `main`.
+- Volver a medir después de integrar: `main` tiene un cambio posterior que baja la demora y estas mediciones no lo incluyen.
 - Textos de la interfaz todavía atados a la biblioteca: "Silvia · Directora" como hablante por defecto, tutorial y demo grabada.
 - Pruebas del extractor, de las decisiones y del bot: siguen con frases de la biblioteca.
 - `CLAUDE.md` y `evaluacion/README.md` del prototipo: describen la biblioteca.

@@ -10,7 +10,9 @@
 
 ## Prototipo
 
-El prototipo (app, demo, documentación mock y el bot de reuniones) vive en un repo privado aparte: https://github.com/vickychappuis/prototipo-tesis (antes en `PROTOTIPO/` de este repo, hasta el 30/10/2026). Este repo queda como el registro de la investigación: sprints, marco, decisiones.
+El prototipo (app, demo, documentación del caso y el bot de reuniones) vive en un repo privado aparte: https://github.com/vickychappuis/prototipo-tesis (antes en `PROTOTIPO/` de este repo, hasta el 30/10/2026). Este repo queda como el registro de la investigación: sprints, marco, decisiones.
+
+Caso del prototipo: obras y mantenimiento edilicio (Udelar 2005, grupo 2), que reemplazó a la biblioteca el 3/12/2026. Detalle en `sprint 26/CASO_REAL.md`.
 
 ## Resumen
 

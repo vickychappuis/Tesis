@@ -10,16 +10,14 @@ Fuente: [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis
 
 ## A decidir
 
-1. Si se suma un proyecto con documentación de otro tipo (historias de usuario).
-2. Si los enunciados de las actas se usan textuales o adaptados a frases dichas por el cliente.
-
-## Propuesta
-
-- **Caso principal:** Obras y mantenimiento edilicio (2005, grupo 2). Es el registro más completo de la memoria, el cliente es el usuario del negocio y hay al menos dos ejemplos por caso.
-- **Para mostrar que la herramienta se adapta**, sumar uno de estos dos:
+- Si se suma un proyecto con documentación de otro tipo, para mostrar que la herramienta se adapta:
   - Mascotas perdidas (2016, grupo 1): documentación con historias de usuario por sprint. Su contradicción es débil.
-  - Droguería, pedidos web de farmacias (2013, grupo 10): otro dominio, con los cuatro casos claros. Su documentación es del mismo tipo que la del caso principal.
-- **Alternativa más simple:** Librería del centro de estudiantes (2008, grupo 8). Completa y fácil de entender, pero muy parecida a la biblioteca.
+  - Droguería, pedidos web de farmacias (2013, grupo 10): otro dominio, con los cuatro casos claros. Su documentación es del mismo tipo que la del caso elegido.
+
+## Por qué se eligió
+
+- Es el registro más completo de la memoria, el cliente es el usuario del negocio y hay al menos dos ejemplos por caso.
+- Alternativa más simple, descartada: Librería del centro de estudiantes (2008, grupo 8). Completa y fácil de entender, pero muy parecida a la biblioteca.
 
 ## Criterios
 
@@ -60,7 +58,7 @@ Pedidos de arreglo de una facultad, que llegan por web, correo, teléfono o en p
 
 - **A favor:** las actas distinguen lo que dijo el cliente de lo que respondió el equipo, y registran sus cambios de opinión.
 - **A favor:** la especificación se actualiza después de cada reunión, así que se puede comprobar cómo se resolvió cada punto.
-- **En contra:** el sistema perdió stock, compras y facturas en octubre; hay que recortar esas partes a mano. La base queda en unas 21.000 palabras.
+- **En contra:** el alcance fue cambiando: compras, facturas y proveedores salieron antes del corte; productos y stock, en octubre. El recorte hecho está en `sprint 26/CASO_REAL.md`.
 - **En contra:** la especificación es sobre todo altas, bajas y consultas; las reglas más ricas están en las actas.
 - **En contra:** formatos de 2005 y documentos con datos internos de la oficina que hay que quitar.
 
@@ -126,16 +124,6 @@ Compras, ventas, consignaciones y caja de una librería chica.
 - **Pasaje de lista escolar (2015):** una sola acta, sin decir quién pidió qué.
 - **Agenda y presupuestos para oficios (2012):** el cliente es una empresa de software que imagina el producto.
 - **Gestión de horas (2010), préstamos de un laboratorio (2017), bedelía web (2017), direcciones en el mapa (2009) y mesa de ayuda (2012):** pocas actas, o actas que no registran lo que pidió el cliente.
-
-## Preparación del caso elegido
-
-- Cargar solo la documentación anterior a la fecha de corte, y la de un solo grupo: los pedidos nuevos de un grupo suelen figurar en los documentos del otro.
-- Convertir los documentos a texto y partirlos por tema; son más largos que toda la documentación actual de la biblioteca.
-- Poner fecha a cada acta y escribir el índice y la descripción del proyecto que usa el prototipo.
-- Quitar los nombres de personas y los datos internos de las organizaciones.
-- Escribir el guion, la hoja de contexto para el participante y el resultado esperado de cada caso.
-- Rehacer los casos de prueba del prototipo, hoy atados a la biblioteca, y volver a medir la demora.
-- El material real cubre requisitos, actas, alcance, glosario y casos de uso. No trae tickets ni políticas.
 
 ## Limitaciones a declarar
 

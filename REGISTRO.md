@@ -318,13 +318,12 @@
 
 - Foco acordado (call del 26/11): presentación del prototipo para el jueves 3/12 y elegir uno o dos proyectos de la memoria organizacional como caso de validación
 - Plan de validación con los ajustes de Daniel (`sprint 26/PLAN_VALIDACION.md`): reunión simulada de unos 15 minutos por persona, 6 a 10 participantes, cuatro casos y encuesta de aceptación (TAM)
-- Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida y acta de la sesión)
-- Proyectos candidatos de la memoria organizacional (`sprint 26/CANDIDATOS_MEMORIA.md`): 124 grupos de 2004 a 2017 contados por cantidad de documentos y 23 leídos en detalle, con dos rondas de revisión. Criterio: el registro más completo y diverso. Se propone como caso principal obras y mantenimiento edilicio (2005) y, para mostrar que la herramienta se adapta, sumar mascotas perdidas (2016, historias de usuario) o la droguería con pedidos web (2013); la Librería del centro de estudiantes (2008) queda como alternativa más simple
+- Proyectos candidatos de la memoria organizacional (`sprint 26/CANDIDATOS_MEMORIA.md`): 124 grupos de 2004 a 2017 contados por cantidad de documentos y 23 leídos en detalle, con dos rondas de revisión. Criterio: el registro más completo y diverso.
 - Caso real elegido (3/12): obras y mantenimiento edilicio (2005, grupo 2). Todos sus documentos quedaron bajados fuera del repo; muestra de cada tipo de documento: https://claude.ai/artifact/9mzfF3MKzYRRygjTYsxnk5
 - Caso real cargado en el prototipo (3/12, `sprint 26/CASO_REAL.md`): 43 documentos al 19/9/2005 salidos de 16 originales, guion de demo con frases de las reuniones posteriores. Medido en dos corridas de 15 enunciados: 15 y 14 veredictos esperados, mediana de 10 a 11 s (6 s con la biblioteca). En la rama `caso-obras` del prototipo
 - Overleaf (3/12): feedback de Daniel del 24/11 sobre los capítulos 2 y 3. Sección 2.2 con el tipo de información de una especificación y las formas de documentar requisitos; secciones 2.4 y 2.5 fusionadas; sección 3.2 presentada con los lineamientos de una revisión multivocal (Garousi et al., 2019), las cinco subpreguntas como preguntas de la revisión y tabla de criterios. Revisado por 2 chequeadores
-- Pasa al sprint 27: estructurar 3.3 a 3.5 según las subpreguntas y sumar Claude Meetings como trabajo relacionado
-- Overleaf: requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
+- Pasa al sprint 27: ver `sprint 26/resumen_call.md`
+- Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
 - Prototipo: toda decisión se puede deshacer durante la sesión, también en el uso directo de la web
 
 ---
