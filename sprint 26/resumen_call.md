@@ -44,3 +44,7 @@
 - [ ] Empezar a definir a quién convocar para la validación.
 - [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado del Overleaf.
 - [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
+- [ ] Actualizar el capítulo de la PoC del Overleaf al caso real de obras:
+  - RF5 dice "Parcial (7 tipos, sin casos de uso)" y el caso real ya incluye casos de uso y validaciones.
+  - La tabla de recorte dice "Diez iniciales, de siete tipos".
+  - Un ejemplo usa los préstamos de material de referencia a docentes, que es de la biblioteca.
