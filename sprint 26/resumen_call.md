@@ -28,7 +28,7 @@
 
 ## Próximos pasos (sprint 26)
 
-- [ ] Preparar la presentación del prototipo para el jueves 3/12.
+- [x] Preparar la presentación del prototipo para el jueves 3/12 (presentado en la call del 3/12).
 - [x] Revisar la memoria organizacional del Proyecto de Ingeniería de Software y elegir uno o dos proyectos candidatos (`sprint 26/CANDIDATOS_MEMORIA.md`). Elegido el 3/12: obras y mantenimiento edilicio (2005, grupo 2).
 - [x] Marcar en el Overleaf qué requisitos del alcance cubre la PoC (27/11).
 - [x] Actualizar requisitos y diseño en el Overleaf con la búsqueda implementada y el acta (27/11).
@@ -39,12 +39,5 @@
 
 ## Pasa al sprint 27
 
-- [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
-- [ ] Terminar de pasar el prototipo al caso real (`sprint 26/CASO_REAL.md`): la documentación al 19/9/2005 ya está cargada y probada en la rama `caso-obras`; falta pasarla a `main`, los textos de la interfaz y la hoja de contexto para el participante.
-- [ ] Empezar a definir a quién convocar para la validación.
-- [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado del Overleaf.
-- [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
-- [ ] Actualizar el capítulo de la PoC del Overleaf al caso real de obras:
-  - RF5 dice "Parcial (7 tipos, sin casos de uso)" y el caso real ya incluye casos de uso y validaciones.
-  - La tabla de recorte dice "Diez iniciales, de siete tipos".
-  - Un ejemplo usa los préstamos de material de referencia a docentes, que es de la biblioteca.
+- Lo pendiente sigue en `sprint 27/resumen_call.md`.
+- [x] Pasar el prototipo al caso real: el caso de obras quedó en `main` del prototipo el 3/12. La hoja de contexto para el participante pasa al sprint 27.

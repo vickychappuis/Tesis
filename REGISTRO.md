@@ -314,7 +314,7 @@
 
 ---
 
-## Sprint 26 — 27 nov 2026 →
+## Sprint 26 — 27 nov → jueves 3 dic 2026
 
 - Foco acordado (call del 26/11): presentación del prototipo para el jueves 3/12 y elegir uno o dos proyectos de la memoria organizacional como caso de validación
 - Plan de validación con los ajustes de Daniel (`sprint 26/PLAN_VALIDACION.md`): reunión simulada de unos 15 minutos por persona, 6 a 10 participantes, cuatro casos y encuesta de aceptación (TAM)
@@ -323,9 +323,16 @@
 - Caso real cargado en el prototipo (3/12, `sprint 26/CASO_REAL.md`): 43 documentos al 19/9/2005 salidos de 16 originales, guion de demo con frases de las reuniones posteriores. Medido en dos corridas de 15 enunciados: 15 y 14 veredictos esperados, mediana de 10 a 11 s (6 s con la biblioteca). En la rama `caso-obras` del prototipo
 - Overleaf (3/12): feedback de Daniel del 24/11 sobre los capítulos 2 y 3. Sección 2.2 con el tipo de información de una especificación y las formas de documentar requisitos; secciones 2.4 y 2.5 fusionadas; sección 3.2 presentada con los lineamientos de una revisión multivocal (Garousi et al., 2019), las cinco subpreguntas como preguntas de la revisión y tabla de criterios. Revisado por 2 chequeadores
 - Overleaf (3/12): tabla de requisitos de la PoC ajustada. RF22 pasa a Futuro y toma la documentación de donde el equipo la guarda (SharePoint, Google Drive o GitHub); se quitan los no funcionales de adaptabilidad, escala y acceso, y cumplimiento; quedan 23 funcionales y 9 no funcionales, renumerados, y el alcance en tres valores (PoC, Parcial, Futuro)
-- Pasa al sprint 27: ver `sprint 26/resumen_call.md`
+- Pasa al sprint 27: ver `sprint 27/resumen_call.md`
 - Overleaf (27/11): requisitos y diseño de la PoC al día con el prototipo (búsqueda híbrida, acta de la sesión, alcances de RF7, RF12, RF16, RF20, RF23 y RNF10 reformulado), revisado por 5 chequeadores
 - Prototipo: toda decisión se puede deshacer durante la sesión, también en el uso directo de la web
 - Prototipo (3/12): el caso de obras quedó en `main` y la biblioteca salió de la interfaz, los prompts, las pruebas y la documentación del repo. Guion de demo de 9 pasos probado de punta a punta (`demo/GUION.md` del prototipo): decisión por voz y acta al cerrar funcionan; decisiones 18 de 18 y extractor 6 de 6 con frases del caso real
+- Call con Daniel (3 dic, `sprint 27/resumen_call.md`): prototipo y guion aprobados; próximo paso, un nivel más de automatismo en el que el bot aplica solo las acciones sobre cada hallazgo; validación en una sesión grupal grabada de unos 15 minutos con 5 o 6 personas y encuesta breve; desarrollo y validación cerrados en diciembre, enero y febrero para el cierre, entrega en marzo
+
+---
+
+## Sprint 27 — 4 dic 2026 →
+
+- Foco acordado (call del 3/12): nivel 3 de automatismo del prototipo (para el 10/12) y armar la sesión de validación; el Overleaf queda postergado
 
 ---
