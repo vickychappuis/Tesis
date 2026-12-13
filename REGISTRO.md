@@ -334,5 +334,12 @@
 ## Sprint 27 — 4 dic 2026 →
 
 - Foco acordado (call del 3/12): nivel 3 de automatismo del prototipo (para el 10/12) y armar la sesión de validación; el Overleaf queda postergado
+- Prototipo (13/12), nivel 3 de automatismo: las acciones se aplican desde lo que se dice aunque no se nombre la tarjeta (toma la última mostrada o pregunta a cuál, y la respuesta aplica la decisión); 28 frases de decisión de prueba, 28 acertadas en la última corrida
+- Prototipo (13/12): acciones mantener, cambiar, agregar como nuevo y dejar pendiente (esta última en todos los veredictos), cada cambio con el documento y la sección a tocar; al cierre se listan para que una persona los confirme, sin editar la documentación
+- Prototipo (13/12): la tarjeta y el acta muestran el recorrido de cada decisión (qué se dijo, qué se revirtió, quién); el acta suma los pendientes para la próxima reunión
+- Prototipo (13/12): aviso de inconsistencia con lo dicho antes en la misma reunión; 12 casos de prueba, 12 acertados
+- Prototipo (13/12): el documento se abre en la cita subrayada (antes no se desplazaba si la cita empezaba en un renglón de lista)
+- Prototipo (13/12): OpenAI dio de baja el modelo que usaba; con `gpt-5.4-mini`, 14 y 15 de 15 veredictos esperados y mediana de 2,8 s (antes 10 a 11 s); el guion de 9 pasos pasa entero, 6 a 7 s por frase
+- Estados de las tarjetas documentados (`sprint 27/ESTADOS_TARJETAS.md`): veredictos, acciones de cada uno, transiciones y roles de cada paso
 
 ---
