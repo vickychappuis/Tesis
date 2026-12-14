@@ -342,5 +342,7 @@
 - Prototipo (13/12): OpenAI dio de baja el modelo que usaba; con `gpt-5.4-mini`, 14 y 15 de 15 veredictos esperados y mediana de 2,8 s (antes 10 a 11 s); el guion de 9 pasos pasa entero, 6 a 7 s por frase
 - Prototipo (14/12): los veredictos se muestran como Conflicto, Conforme y No contemplado, en lugar de choca y coincide
 - Estados de las tarjetas documentados (`sprint 27/ESTADOS_TARJETAS.md`): veredictos, acciones de cada uno, transiciones y roles de cada paso
+- Prototipo (14/12): al cerrar, cada cambio decidido se muestra como un diff para confirmar: en rojo los renglones que salen, literales del documento, y en verde el texto que propone el asistente, en todos los documentos donde está escrito; no edita la documentación. 13 casos de prueba; en 8 corridas, 13 de 13 en cinco y 11 o 12 en tres
+- Prototipo (14/12): el guion de la demo de lo nuevo pasa entero por el camino del bot (6 tarjetas, decisiones por voz, cierre con acta y cambios a confirmar); banco de decisiones ampliado a 34 frases
 
 ---
