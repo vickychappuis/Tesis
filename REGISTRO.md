@@ -340,6 +340,7 @@
 - Prototipo (13/12): aviso de inconsistencia con lo dicho antes en la misma reunión; 12 casos de prueba, 12 acertados
 - Prototipo (13/12): el documento se abre en la cita subrayada (antes no se desplazaba si la cita empezaba en un renglón de lista)
 - Prototipo (13/12): OpenAI dio de baja el modelo que usaba; con `gpt-5.4-mini`, 14 y 15 de 15 veredictos esperados y mediana de 2,8 s (antes 10 a 11 s); el guion de 9 pasos pasa entero, 6 a 7 s por frase
+- Prototipo (14/12): los veredictos se muestran como Conflicto, Conforme y No contemplado, en lugar de choca y coincide
 - Estados de las tarjetas documentados (`sprint 27/ESTADOS_TARJETAS.md`): veredictos, acciones de cada uno, transiciones y roles de cada paso
 
 ---

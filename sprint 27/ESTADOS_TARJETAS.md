@@ -6,16 +6,18 @@ Cada cosa que el cliente dice y se puede confrontar queda en una tarjeta numerad
 
 | Veredicto | Qué significa | Cómo arranca |
 |---|---|---|
-| Choca | Lo dicho contradice lo documentado. Trae la cita y una pregunta al cliente. | Abierta: espera respuesta |
+| Conflicto | Lo dicho contradice lo documentado. Trae la cita y una pregunta al cliente. | Abierta: espera respuesta |
 | No contemplado | Lo dicho no está en la documentación: es un pedido nuevo. Trae una prioridad sugerida. | Abierta: espera respuesta |
-| Coincide | Lo dicho es lo que ya está documentado. | Cerrada sola: se confirma al instante |
+| Conforme | Lo dicho es lo que ya está documentado. | Cerrada sola: se confirma al instante |
 | No accionable | Charla, saludos, comentarios. | No genera tarjeta |
 
 Además, una tarjeta puede llevar la anotación **inconsistente con #n**: lo dicho contradice algo dicho o decidido antes en la misma reunión. No es un veredicto: acompaña al que tenga.
 
+En la tarjeta, el chat y el acta se leen como Conflicto, Conforme y No contemplado (antes: choca, coincide, no contemplado). Los nombres internos del código no cambiaron.
+
 ## Acciones por veredicto
 
-| Acción | Choca | No contemplado | Coincide | Cómo queda la tarjeta |
+| Acción | Conflicto | No contemplado | Conforme | Cómo queda la tarjeta |
 |---|---|---|---|---|
 | Mantener | Sí | | | Se mantiene lo escrito |
 | Cambiar | Sí | | | Se cambia lo acordado: vale lo que dijo el cliente |
@@ -30,8 +32,8 @@ Cambiar y agregar como nuevo piden tocar la documentación: la tarjeta suma el d
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Abierta: choca / no contemplado
-    [*] --> Confirmada: coincide
+    [*] --> Abierta: conflicto / no contemplado
+    [*] --> Confirmada: conforme
     Abierta --> Decidida: mantener, cambiar, agregar
     Abierta --> Pendiente: dejar pendiente
     Abierta --> Descartada: descartar
