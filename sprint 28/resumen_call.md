@@ -29,7 +29,8 @@
 
 ## Próximos pasos (sprint 28)
 
-- [ ] Decidir qué queda de la pantalla de cambios propuestos (diff): con el alcance acordado alcanza el acta con el documento y la sección de cada cambio.
+- [x] Decidido (15/12): al cierre queda solo el acta, con el documento y la sección de cada cambio. La pantalla de cambios propuestos (diff) sale.
+- [ ] Sacar del prototipo la pantalla de cambios propuestos y lo que solo la usa.
 - [ ] Grabar el video del prototipo por la web.
 - [ ] Grabar el video del prototipo por Meet.
 - [ ] Escribir la hoja de contexto para el participante.

@@ -352,6 +352,7 @@
 ## Sprint 28 — 15 dic → jueves 17 dic 2026
 
 - Foco acordado (call del 14/12): preparar la validación para el jueves 17/12: videos del prototipo por la web y por Meet, hoja de contexto para el participante y candidatos
+- Decisión (15/12): al cierre de la sesión queda solo el acta; la pantalla de cambios propuestos (diff) sale del prototipo
 - Prototipo (15/12): el acta queda como el accionable de la reunión: acuerdos agrupados por cómo terminó cada planteo, y por cada cambio o pedido nuevo el documento, la sección y los renglones donde está hoy la información; pendientes y descartado aparte
 
 ---
