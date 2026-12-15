@@ -331,7 +331,7 @@
 
 ---
 
-## Sprint 27 — 4 dic 2026 →
+## Sprint 27 — 4 dic → lunes 14 dic 2026
 
 - Foco acordado (call del 3/12): nivel 3 de automatismo del prototipo (para el 10/12) y armar la sesión de validación; el Overleaf queda postergado
 - Prototipo (13/12), nivel 3 de automatismo: las acciones se aplican desde lo que se dice aunque no se nombre la tarjeta (toma la última mostrada o pregunta a cuál, y la respuesta aplica la decisión); 28 frases de decisión de prueba, 28 acertadas en la última corrida
@@ -344,5 +344,13 @@
 - Estados de las tarjetas documentados (`sprint 27/ESTADOS_TARJETAS.md`): veredictos, acciones de cada uno, transiciones y roles de cada paso
 - Prototipo (14/12): al cerrar, cada cambio decidido se muestra como un diff para confirmar: en rojo los renglones que salen, literales del documento, y en verde el texto que propone el asistente, en todos los documentos donde está escrito; no edita la documentación. 13 casos de prueba; en 8 corridas, 13 de 13 en cinco y 11 o 12 en tres
 - Prototipo (14/12): el guion de la demo de lo nuevo pasa entero por el camino del bot (6 tarjetas, decisiones por voz, cierre con acta y cambios a confirmar); banco de decisiones ampliado a 34 frases
+- Call con Daniel (14 dic, `sprint 28/resumen_call.md`): alcance del bot acordado: identifica lo que debería cambiarse y en qué documento, y nunca edita la documentación; el acta alcanza. No se amplía más el prototipo. Validación con compañeros de facultad si se consigue antes de Navidad; si no, fines de enero o principios de febrero
+- Pasa al sprint 28: ver `sprint 28/resumen_call.md`
+
+---
+
+## Sprint 28 — 15 dic → jueves 17 dic 2026
+
+- Foco acordado (call del 14/12): preparar la validación para el jueves 17/12: videos del prototipo por la web y por Meet, hoja de contexto para el participante y candidatos
 
 ---

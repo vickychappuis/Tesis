@@ -52,21 +52,12 @@
 
 ## Próximos pasos (sprint 27)
 
-- [ ] Nivel 3 de automatismo: que las acciones sobre las tarjetas se apliquen desde lo que se dice, con agentes separados si conviene (para el 10/12).
-- [ ] Acciones de las tarjetas: mantener, cambiar, agregar como nuevo y dejar pendiente, cada una con el documento y la sección a cambiar.
-- [ ] Registrar los cambios de opinión dentro de la conversación y detectar inconsistencias entre lo dicho.
-- [ ] Documentar los estados de las tarjetas: veredictos y acciones posibles de cada uno.
-- [ ] Veredicto con lenguaje más formal.
-- [ ] Preguntarle a un compañero de trabajo cómo resuelven la confirmación de los cambios que propone un agente.
-- [ ] Sesión de validación: a quién convocar, si hace falta un guion por persona y la hoja de contexto para el participante.
-- [ ] Hacer la sesión grabada y la encuesta antes de fin de diciembre.
-- [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
+- [x] Nivel 3 de automatismo: que las acciones sobre las tarjetas se apliquen desde lo que se dice (13/12).
+- [x] Acciones de las tarjetas: mantener, cambiar, agregar como nuevo, dejar pendiente y descartar, con el documento y la sección a cambiar (13/12).
+- [x] Registrar los cambios de opinión dentro de la conversación y detectar inconsistencias entre lo dicho (13/12).
+- [x] Documentar los estados de las tarjetas (`sprint 27/ESTADOS_TARJETAS.md`).
+- [x] Veredicto con lenguaje más formal: conflicto, conforme y no contemplado (14/12).
 
-## Overleaf, postergado
+## Pasa al sprint 28
 
-- [ ] Agregar el agente de reuniones de Anthropic al trabajo relacionado.
-- [ ] Estructurar 3.3 a 3.5 según las cinco subpreguntas y responderlas explícitamente (feedback de Daniel del 24/11). Opciones de estructura: https://claude.ai/artifact/RsLUxtJapBNPaaoVBjZvum
-- [ ] Actualizar el capítulo de la PoC al caso real de obras:
-  - RF5 dice "Parcial (7 tipos, sin casos de uso)" y el caso real ya incluye casos de uso y validaciones.
-  - La tabla de recorte dice "Diez iniciales, de siete tipos".
-  - Un ejemplo usa los préstamos de material de referencia a docentes, que es de la biblioteca.
+- Lo pendiente sigue en `sprint 28/resumen_call.md`: la sesión de validación, la consulta al compañero de trabajo, el aviso a Daniel y el Overleaf.
