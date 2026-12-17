@@ -355,5 +355,7 @@
 - Decisión (15/12): al cierre de la sesión queda solo el acta; la pantalla de cambios propuestos (diff) sale del prototipo
 - Prototipo (15/12): el acta queda como el accionable de la reunión: acuerdos agrupados por cómo terminó cada planteo, y por cada cambio o pedido nuevo el documento, la sección y los renglones donde está hoy la información; pendientes y descartado aparte
 - Validación (16/12): la sesión se prepara para 3 participantes (Daniel habló de 5 o 6); se consulta en la call del 17/12
+- Validación (16/12): material de la sesión en el prototipo (`demo/`): hoja de contexto para el participante, guion de los tres roles (cliente, analista y desarrollo) con un tramo libre, y guion del moderador; el guion pasó entero dos veces con tres hablantes
+- Prototipo (16/12): la respuesta a una pregunta del asistente vuelve a evaluar su tarjeta, y la reunión se cierra con un botón en la web
 
 ---
