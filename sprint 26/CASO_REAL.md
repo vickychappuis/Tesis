@@ -8,7 +8,8 @@ Estado al 3/12/2026.
 - Sistema para la oficina de obras y mantenimiento de una facultad: los pedidos de arreglo llegan por web, correo, teléfono o en persona y se convierten en órdenes de trabajo que se validan, planifican y cierran.
 - Cliente: el administrador de la oficina, presente en las 18 reuniones.
 - Reemplaza a la biblioteca como caso del prototipo.
-- Por qué se eligió y fuente: `sprint 26/CANDIDATOS_MEMORIA.md`.
+- Fuente oficial: [material del grupo 2, 2005](https://www.fing.edu.uy/inco/cursos/ingsoft/pis/memoria/dvd01/experiencia2005/material05/memoriaOOgrupo2.htm), en la [memoria organizacional](https://www.fing.edu.uy/inco/cursos/ingsoft/pis/memoria/index.htm) del curso.
+- Por qué se eligió: `sprint 26/CANDIDATOS_MEMORIA.md`.
 
 ## Fecha de corte
 
