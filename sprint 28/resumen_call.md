@@ -31,17 +31,15 @@
 
 - [x] Decidido (15/12): al cierre queda solo el acta, con el documento y la sección de cada cambio. La pantalla de cambios propuestos (diff) sale.
 - [x] Sacar del prototipo la pantalla de cambios propuestos y lo que solo la usa.
-- [ ] Grabar el video del prototipo por la web.
-- [ ] Grabar el video del prototipo por Meet.
-- [ ] Escribir la hoja de contexto para el participante.
-- [ ] Definir cómo se lleva la sesión de validación y adaptar `sprint 26/PLAN_VALIDACION.md`, que prevé reuniones individuales con 6 a 10 personas.
-- [ ] Armar la lista de candidatos y convocar a compañeros o amigos de facultad.
+- [x] Escribir la hoja de contexto para el participante (`sprint 28/tutorial_prototipo.pdf`, enviada a Daniel el 17/12).
+- [x] Definir cómo se lleva la sesión de validación (call del 17/12, en `sprint 29/resumen_call.md`).
 - Decidido (16/12): la sesión de validación pasa a tener dos participantes, cliente y jefe de proyecto, para que la reunión fluya mejor.
-- [ ] Adaptar a los dos roles el material de la sesión en `demo/` del prototipo, armado para tres (cliente, analista y desarrollo).
-- [ ] Hablar con Daniel el 17/12: la sesión se arma para 2 participantes, no 5 o 6 como se habló el 3/12.
-- [ ] Recargar créditos de OpenAI antes de grabar los videos.
-- [ ] Preguntarle a un compañero de trabajo cómo resuelven la confirmación de los cambios que propone un agente.
-- [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
+- Reemplazado (17/12): en vez de adaptar el material de `demo/` a dos roles, se arma el guion sencillo del sprint 29.
+- [x] Hablar con Daniel el 17/12: de acuerdo con sesiones chicas, varias en vez de una grande.
+
+## Pasa al sprint 29
+
+- Lo pendiente sigue en `sprint 29/resumen_call.md`: los videos, los candidatos, los créditos de OpenAI, la consulta al compañero de trabajo y el aviso a Daniel.
 
 ## Overleaf, postergado
 

@@ -360,3 +360,12 @@
 - Prototipo (16/12): la respuesta a una pregunta del asistente vuelve a evaluar su tarjeta, y la reunión se cierra con un botón en la web
 
 ---
+- Hoja de contexto (17/12): tutorial del prototipo para los participantes (`sprint 28/tutorial_prototipo.pdf`), enviado a Daniel
+- Call con Daniel (17 dic, `sprint 29/resumen_call.md`): tres validaciones: testing unitario de cada funcionalidad, sesiones con usuarios con un guion igual para todos y un tramo libre al final, y sensibilidad ante situaciones caóticas. Sesión de prueba con Daniel el lunes 21/12
+- Pasa al sprint 29: ver `sprint 29/resumen_call.md`
+
+---
+
+## Sprint 29 — 18 dic → lunes 21 dic 2026
+
+- Foco acordado (call del 17/12): plan de pruebas, guion sencillo de la sesión con usuarios, videos y contactar participantes
