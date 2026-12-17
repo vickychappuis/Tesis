@@ -49,9 +49,9 @@ Temas de requisitos y casos de uso: órdenes de trabajo, planificación, locales
 
 - **Originales cargados (16 archivos):** `sprint 26/caso_real_originales/`. Copia local, no se publica.
 - **Todos los documentos del proyecto (579 archivos):** `sprint 26/caso_real_obras_2005.zip` y `~/studies/casos-reales/obras-2005-g2/`. Copia local, no se publica.
-- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, rama `caso-obras` (subida a GitHub), copia de trabajo en `~/studies/prototipo-tesis-obras`.
-- **Script de conversión:** `preparacion/obras-2005/` en esa misma rama.
-- **Enunciados de prueba:** `evaluacion/casos.json` en esa misma rama.
+- **Documentación convertida:** carpeta `documentacion/` del repo del prototipo, en `main` desde el 3/12.
+- **Script de conversión:** `preparacion/obras-2005/` del repo del prototipo.
+- **Enunciados de prueba:** `evaluacion/casos.json` del repo del prototipo.
 
 ## Guion propuesto para la demo
 
