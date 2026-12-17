@@ -36,7 +36,9 @@
 - [ ] Escribir la hoja de contexto para el participante.
 - [ ] Definir cómo se lleva la sesión de validación y adaptar `sprint 26/PLAN_VALIDACION.md`, que prevé reuniones individuales con 6 a 10 personas.
 - [ ] Armar la lista de candidatos y convocar a compañeros o amigos de facultad.
-- [ ] Hablar con Daniel el 17/12: la sesión se arma para 3 participantes, no 5 o 6 como se habló el 3/12.
+- Decidido (16/12): la sesión de validación pasa a tener dos participantes, cliente y jefe de proyecto, para que la reunión fluya mejor.
+- [ ] Adaptar a los dos roles el material de la sesión en `demo/` del prototipo, armado para tres (cliente, analista y desarrollo).
+- [ ] Hablar con Daniel el 17/12: la sesión se arma para 2 participantes, no 5 o 6 como se habló el 3/12.
 - [ ] Recargar créditos de OpenAI antes de grabar los videos.
 - [ ] Preguntarle a un compañero de trabajo cómo resuelven la confirmación de los cambios que propone un agente.
 - [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf.
