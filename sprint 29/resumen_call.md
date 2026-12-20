@@ -1,6 +1,6 @@
 # Resumen call: Sprint 29 (tres validaciones)
 
-**Fecha:** 17/12/2026 · **Con:** Daniel (tutor) · **Próxima:** lunes 21/12, sesión de prueba con Daniel como participante
+**Fecha:** 17/12/2026 · **Con:** Daniel (tutor) · **Próxima:** lunes 21/12 a las 8, sesión de prueba con Daniel como participante
 
 ## Hoja de contexto
 
@@ -22,11 +22,9 @@
 
 ## Próximos pasos (sprint 29)
 
-- [ ] Grabar los videos del prototipo por la web y por Meet y mandárselos a Daniel (pasa del sprint 28).
-- [ ] Armar el plan de pruebas: un caso corto por funcionalidad, incluidos los casos caóticos.
-- [ ] Armar el guion sencillo de la sesión con usuarios, con el tramo libre al final, y mandárselo a Daniel antes de usarlo.
+- [ ] **Plan de pruebas:** lo corro yo sola, sin participantes. Un caso corto por funcionalidad, más los casos caóticos, cada uno con lo esperado y lo obtenido. Es la evidencia de que se probó todo.
+- [ ] **Guion de la sesión:** lo siguen los participantes, igual para todos, con un tramo libre al final. Mide la utilidad percibida y cierra con la encuesta. Mandárselo a Daniel antes de usarlo.
 - [ ] Contactar a los participantes.
-- [ ] Sesión de prueba con Daniel el lunes 21/12.
-- [ ] Recargar créditos de OpenAI antes de grabar (pasa del sprint 28).
-- [ ] Preguntarle a un compañero de trabajo cómo resuelven la confirmación de los cambios que propone un agente (pasa del sprint 28).
-- [ ] Avisarle a Daniel que el alcance quedó marcado en el Overleaf (pasa del sprint 28).
+- [ ] Sesión de prueba con Daniel, lunes 21/12 a las 8.
+- [x] Recargar créditos de OpenAI.
+- Decidido (20/12): no se graban videos del prototipo; lo que queda grabado son las sesiones de validación.

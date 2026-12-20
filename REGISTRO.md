@@ -369,3 +369,4 @@
 ## Sprint 29 — 18 dic → lunes 21 dic 2026
 
 - Foco acordado (call del 17/12): plan de pruebas, guion sencillo de la sesión con usuarios, videos y contactar participantes
+- Decisión (20/12): no se graban videos del prototipo; quedan grabadas las sesiones de validación
