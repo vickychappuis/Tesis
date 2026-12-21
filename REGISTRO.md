@@ -378,3 +378,4 @@
 - Validación (20/12): paso a paso de la moderadora para una sesión por Meet (`demo/GUION_MODERADOR.md` del prototipo)
 - Prototipo (21/12): las tarjetas quedan con lo mínimo para decidir (sello, frase, con qué choca y documentos citados); una tarjeta conforme no pide respuesta, y quien abre el link de la reunión decide con los botones de la tarjeta
 - Prototipo (21/12): cada tarjeta ofrece respuestas distintas entre sí (en un conflicto, mantener lo escrito o cambiar por lo pedido; descartar queda para lo no contemplado), y el tutorial de los participantes está al día (`sprint 28/tutorial_prototipo.pdf`, con su fuente `.html` al lado)
+- Pendiente (21/12): el plan de pruebas pasa al sprint 30
