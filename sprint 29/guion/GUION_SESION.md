@@ -67,4 +67,4 @@ Cada bloque prueba una tarjeta y una decisión del tutorial. ⏳ = esperar la ta
 - 20/12: cada frase se mandó dos veces sola al asistente y dio la tarjeta esperada las dos veces.
 - 21/12: una tarjeta conforme ya no lleva botones ni admite decisiones, y quien abre el link del chat decide con los botones; el guion no cambia. No se volvió a correr con el modelo.
 - Falta simular la reunión entera en la app, con las decisiones, para ver que cada una cae en su tarjeta.
-- Mandárselo a Daniel antes del lunes 21/12.
+- 21/12: usado en la sesión de prueba (`sprint 29/ANALISIS_SESION_2112.md`). Los ajustes que pidió Daniel están en `sprint 30/resumen_call.md` y se hacen en el sprint 30.

@@ -24,7 +24,7 @@
 
 - [ ] **Plan de pruebas** (pasa al sprint 30): lo corro yo sola, sin participantes. Un caso corto por funcionalidad, más los casos caóticos, cada uno con lo esperado y lo obtenido. Es la evidencia de que se probó todo.
 - [x] **Guion de la sesión** (`sprint 29/guion/`): lo siguen los participantes, igual para todos, con un tramo libre al final. Mide la utilidad percibida y cierra con la encuesta. Mandárselo a Daniel antes de usarlo.
-- [ ] Contactar a los participantes.
-- [ ] Sesión de prueba con Daniel, lunes 21/12 a las 8.
+- [ ] Contactar a los participantes (pasa al sprint 30).
+- [x] Sesión de prueba con Daniel, lunes 21/12 a las 8 (`sprint 29/ANALISIS_SESION_2112.md`).
 - [x] Recargar créditos de OpenAI.
 - Decidido (20/12): no se graban videos del prototipo; lo que queda grabado son las sesiones de validación.

@@ -379,3 +379,12 @@
 - Prototipo (21/12): las tarjetas quedan con lo mínimo para decidir (sello, frase, con qué choca y documentos citados); una tarjeta conforme no pide respuesta, y quien abre el link de la reunión decide con los botones de la tarjeta
 - Prototipo (21/12): cada tarjeta ofrece respuestas distintas entre sí (en un conflicto, mantener lo escrito o cambiar por lo pedido; descartar queda para lo no contemplado), y el tutorial de los participantes está al día (`sprint 28/tutorial_prototipo.pdf`, con su fuente `.html` al lado)
 - Pendiente (21/12): el plan de pruebas pasa al sprint 30
+- Validación (21/12): primera sesión de prueba por Meet con personas, 10 minutos, 13 tarjetas y acta al cierre; el sello salió bien cada vez que el pedido se dijo entero, y las 5 decisiones se tomaron con botones porque la decisión por voz falló por el entorno (`sprint 29/ANALISIS_SESION_2112.md`)
+- Call con Daniel (21 dic, `sprint 30/resumen_call.md`): no se cambia el modo de uso del bot, se retoca lo mínimo y los errores de cada sesión se registran como trabajo futuro; al menos 10 participantes
+- Pasa al sprint 30: ver `sprint 30/resumen_call.md`
+
+---
+
+## Sprint 30 — 22 dic → sin call fija (Daniel de licencia del 30/12 al 17/1)
+
+- Foco acordado (call del 21/12): mejoras mínimas al prototipo, guion ajustado, documento único para el participante, formulario de la encuesta, plan de pruebas y contactar participantes
