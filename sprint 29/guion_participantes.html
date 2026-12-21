@@ -10,8 +10,8 @@
        background:#fff; color:var(--ink); font-family:'Inter Tight',system-ui,sans-serif; font-size:15px; line-height:1.45;
        padding:28px 32px; border-radius:var(--radius,10px); }
   .g .mono { font-family:'JetBrains Mono',ui-monospace,monospace; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); }
-  .g h1 { font-size:28px; margin:6px 0 18px; letter-spacing:-.01em; }
-  .g h2 { margin:30px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  .g h1 { font-size:28px; margin:6px 0 14px; letter-spacing:-.01em; }
+  .g h2 { margin:22px 0 8px; padding-bottom:6px; border-bottom:1px solid var(--line); }
   .g h2 b { color:var(--blue); margin-right:6px; }
   .g .lead { background:#edf0f8; border:1px solid var(--blue); padding:14px 16px; }
   .g .tramos { display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--line); background:var(--paper); }
@@ -22,9 +22,9 @@
   .g .roles { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .g .roles div { border-top:4px solid var(--ink); padding-top:8px; }
   .g .roles span { color:var(--soft); }
-  .g .bloque { border:1px solid var(--line); margin:10px 0; }
-  .g .bloque header { display:flex; justify-content:space-between; align-items:center; background:var(--paper); padding:8px 14px; border-bottom:1px solid var(--line); }
-  .g .linea { display:grid; grid-template-columns:110px 1fr auto; gap:12px; padding:8px 14px; align-items:baseline; }
+  .g .bloque { border:1px solid var(--line); margin:7px 0; }
+  .g .bloque header { display:flex; justify-content:space-between; align-items:center; background:var(--paper); padding:5px 14px; border-bottom:1px solid var(--line); }
+  .g .linea { display:grid; grid-template-columns:140px 1fr auto; gap:12px; padding:6px 14px; align-items:baseline; }
   .g .linea + .linea { border-top:1px dashed var(--line); }
   .g .quien { font-weight:600; }
   .g .quien.jp { color:var(--soft); }
@@ -35,7 +35,7 @@
   .g .dec { font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--blue); white-space:nowrap; }
   .g ul { margin:6px 0; padding-left:20px; }
   .g .nota { color:var(--soft); font-size:13.5px; margin-top:8px; }
-  @media print { .g { padding:0; } .g .bloque { break-inside:avoid; } }
+  @page { margin:12mm 14mm; } @media print { .g { padding:0; font-size:14px; } .g .bloque { break-inside:avoid; } }
 </style>
 </head>
 <body style="margin:0">
@@ -69,34 +69,34 @@
 
   <div class="bloque">
     <header><span class="mono">Tarjeta #2</span><span class="tag bad">CONFLICTO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Los feriados no se tienen que contar para las órdenes de trabajo planificadas."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Ya no queremos recibir pedidos por la web."</span><span class="espera">⏳</span></div>
     <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"Nos marca un conflicto. ¿Qué hacemos?"</span><span></span></div>
     <div class="linea"><span class="quien">Cliente</span><span class="frase">"Cambiémoslo."</span><span class="dec">→ cambiar</span></div>
   </div>
 
   <div class="bloque">
     <header><span class="mono">Tarjeta #3</span><span class="tag bad">CONFLICTO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Las órdenes que genera una planificación entran sin validar, para que alguien las revise."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Lo dejamos como está en el acta?"</span><span></span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Que haya dos prioridades nomás: urgente y normal."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Lo dejamos como está?"</span><span></span></div>
     <div class="linea"><span class="quien">Cliente</span><span class="frase">"La tres, mantenela."</span><span class="dec">→ mantener</span></div>
   </div>
 
   <div class="bloque">
     <header><span class="mono">Tarjeta #4</span><span class="tag new">NO CONTEMPLADO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que una orden de trabajo pueda tener archivos asociados, como manuales o fichas técnicas."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que se pueda pedir también por WhatsApp."</span><span class="espera">⏳</span></div>
     <div class="linea"><span class="quien">Cliente</span><span class="frase">"Agregalo como nuevo."</span><span class="dec">→ agregar</span></div>
   </div>
 
   <div class="bloque">
     <header><span class="mono">Tarjeta #5</span><span class="tag new">NO CONTEMPLADO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Me gustaría que el sistema avise cuando una orden lleva más de un mes abierta."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Que el aviso por correo también le llegue a quien pidió por teléfono."</span><span class="espera">⏳</span></div>
     <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Eso lo vemos ahora o más adelante?"</span><span></span></div>
     <div class="linea"><span class="quien">Cliente</span><span class="frase">"La cinco, dejala pendiente."</span><span class="dec">→ pendiente</span></div>
   </div>
 
   <div class="bloque">
-    <header><span class="mono">Tarjeta #6</span><span class="tag bad">CONFLICTO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Cuando una orden pasa a en compras, quiero cargar ahí la factura del proveedor."</span><span class="espera">⏳</span></div>
+    <header><span class="mono">Tarjeta #6</span><span class="tag new">NO CONTEMPLADO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que en el pedido se pueda adjuntar una foto del problema."</span><span class="espera">⏳</span></div>
     <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Y eso cómo lo ves?"</span><span></span></div>
     <div class="linea"><span class="quien">Cliente</span><span class="frase">"No, eso no va, descartalo."</span><span class="dec">→ descartar</span></div>
   </div>

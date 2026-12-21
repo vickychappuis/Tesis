@@ -27,23 +27,22 @@ Cada bloque prueba una tarjeta y una decisión del tutorial. ⏳ = esperar la ta
 | # | Quién | Frase | Tarjeta esperada | Decisión |
 |---|---|---|---|---|
 | 1 | Cliente | "Una orden cerrada no se vuelve a abrir." ⏳ | #1 Conforme | ninguna (no hace falta responder) |
-| 2 | Cliente | "Los feriados no se tienen que contar para las órdenes de trabajo planificadas." ⏳ | #2 Conflicto, acta 1/9 | |
+| 2 | Cliente | "Ya no queremos recibir pedidos por la web." ⏳ | #2 Conflicto (acta 16/8, pedidos por web) | |
 | | JP | "Nos marca un conflicto. ¿Qué hacemos?" | | |
 | | Cliente | "Cambiémoslo." | | Cambiar (última tarjeta) |
-| 3 | Cliente | "Las órdenes que genera una planificación entran sin validar, para que alguien las revise." ⏳ | #3 Conflicto, acta 24/8 (entran validadas) | |
-| | JP | "¿Lo dejamos como está en el acta?" | | |
+| 3 | Cliente | "Que haya dos prioridades nomás: urgente y normal." ⏳ | #3 Conflicto (glosario: tres prioridades) | |
+| | JP | "¿Lo dejamos como está?" | | |
 | | Cliente | "La tres, mantenela." | | Mantener (por número) |
-| 4 | Cliente | "Quiero que una orden de trabajo pueda tener archivos asociados, como manuales o fichas técnicas." ⏳ | #4 No contemplado | |
+| 4 | Cliente | "Quiero que se pueda pedir también por WhatsApp." ⏳ | #4 No contemplado | |
 | | Cliente | "Agregalo como nuevo." | | Agregar |
-| 5 | Cliente | "Me gustaría que el sistema avise cuando una orden lleva más de un mes abierta." ⏳ | #5 No contemplado | |
+| 5 | Cliente | "Que el aviso por correo también le llegue a quien pidió por teléfono." ⏳ | #5 No contemplado | |
 | | JP | "¿Eso lo vemos ahora o más adelante?" | | |
 | | Cliente | "La cinco, dejala pendiente." | | Pendiente (por número) |
-| 6 | Cliente | "Cuando una orden pasa a en compras, quiero cargar ahí la factura del proveedor." ⏳ | #6 Conflicto (cita el alcance) | |
+| 6 | Cliente | "Quiero que en el pedido se pueda adjuntar una foto del problema." ⏳ | #6 No contemplado | |
 | | JP | "¿Y eso cómo lo ves?" | | |
 | | Cliente | "No, eso no va, descartalo." | | Descartar |
 
-- Los bloques 1 y 2 vienen del tutorial: el diagrama (cerrada no se reabre) y el ejemplo de los feriados.
-- Los bloques 3 a 6 usan temas del tutorial: la planificación, un pedido nuevo, los avisos y lo que quedó fuera del alcance.
+- Todas son pedidos simples sobre lo que muestra la página 2 del tutorial: estados, vías del pedido, prioridades y avisos.
 - Las líneas del JP son preguntas sin contenido del sistema: si afirma algo, abre una tarjeta o toma la decisión antes que el Cliente.
 - Si una tarjeta no sale con el número esperado, el Cliente dice el número que ve.
 
@@ -65,6 +64,6 @@ Cada bloque prueba una tarjeta y una decisión del tutorial. ⏳ = esperar la ta
 
 ## Antes de usarlo
 
-- Probado el 20/12 en la web, dos corridas enteras: todas las tarjetas y decisiones salieron como se esperaba, salvo "Sí, mantenelo", que una vez preguntó a cuál tarjeta se refería. Se cambió por "La tres, mantenela": 3 de 3.
-- La tarjeta #6 cita el alcance, pero su línea roja puede encabezarla un acta.
+- 20/12: cada frase se mandó dos veces sola al asistente y dio la tarjeta esperada las dos veces.
+- Falta simular la reunión entera en la app, con las decisiones, para ver que cada una cae en su tarjeta.
 - Mandárselo a Daniel antes del lunes 21/12.
