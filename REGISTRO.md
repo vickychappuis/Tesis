@@ -370,7 +370,7 @@
 
 - Foco acordado (call del 17/12): plan de pruebas, guion sencillo de la sesión con usuarios, videos y contactar participantes
 - Decisión (20/12): no se graban videos del prototipo; quedan grabadas las sesiones de validación
-- Guion de la sesión (20/12): seis frases fijas siguiendo el tutorial, tramo libre y encuesta; probado contra la app (`sprint 29/GUION_SESION.md`, hoja para participantes en `sprint 29/guion_participantes.html`)
+- Guion de la sesión (20/12): seis pedidos simples con frase fija (vías, prioridades, avisos), tramo libre y encuesta; cada frase probada sola, falta la reunión entera (`sprint 29/guion/`: GUION_SESION.md y la hoja para participantes en pdf)
 - Prototipo (20/12): una reunión de Meet se sigue por link: al entrar, el bot postea en el chat el link de la sesión en producción; quien lo tiene ve las tarjetas en vivo y, al cierre, el acta para descargar, sin clave y en solo lectura
 - Prototipo (20/12): el bot oye desde que entra a la reunión (en dos entradas reales, el audio llegó al segundo 1) y cierra solo si queda sin nadie un minuto
 - Prototipo (20/12): el acta de una sesión de validación no entra a la documentación, así todas las parejas parten de la misma
