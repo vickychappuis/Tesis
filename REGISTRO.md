@@ -376,3 +376,4 @@
 - Prototipo (20/12): el acta de una sesión de validación no entra a la documentación, así todas las parejas parten de la misma
 - Prototipo (20/12): primera prueba completa del bot en un Meet real con la versión actual: veredictos en el chat y en la cámara, decisión por voz y cierre con el link al acta
 - Validación (20/12): paso a paso de la moderadora para una sesión por Meet (`demo/GUION_MODERADOR.md` del prototipo)
+- Prototipo (21/12): las tarjetas quedan con lo mínimo para decidir (sello, frase, con qué choca y documentos citados); una tarjeta conforme no pide respuesta, y quien abre el link de la reunión decide con los botones de la tarjeta
