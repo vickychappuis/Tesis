@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guion de la reunión</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  .g { --ink:#23211d; --soft:#6b665c; --line:#d9d4c7; --paper:#fbf9f4; --chip:#f3efe5; --blue:#2f4fa0;
+       --ok:#2e6b45; --bad:#a3322b; --new:#9a6a12;
+       background:#fff; color:var(--ink); font-family:'Inter Tight',system-ui,sans-serif; font-size:15px; line-height:1.45;
+       padding:28px 32px; border-radius:var(--radius,10px); }
+  .g .mono { font-family:'JetBrains Mono',ui-monospace,monospace; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); }
+  .g h1 { font-size:28px; margin:6px 0 18px; letter-spacing:-.01em; }
+  .g h2 { margin:30px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  .g h2 b { color:var(--blue); margin-right:6px; }
+  .g .lead { background:#edf0f8; border:1px solid var(--blue); padding:14px 16px; }
+  .g .tramos { display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--line); background:var(--paper); }
+  .g .tramos div { padding:12px 14px; border-right:1px solid var(--line); }
+  .g .tramos div:last-child { border-right:0; }
+  .g .tramos strong { display:block; font-size:16px; }
+  .g .tramos span { color:var(--soft); font-size:13px; }
+  .g .roles { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .g .roles div { border-top:4px solid var(--ink); padding-top:8px; }
+  .g .roles span { color:var(--soft); }
+  .g .bloque { border:1px solid var(--line); margin:10px 0; }
+  .g .bloque header { display:flex; justify-content:space-between; align-items:center; background:var(--paper); padding:8px 14px; border-bottom:1px solid var(--line); }
+  .g .linea { display:grid; grid-template-columns:110px 1fr auto; gap:12px; padding:8px 14px; align-items:baseline; }
+  .g .linea + .linea { border-top:1px dashed var(--line); }
+  .g .quien { font-weight:600; }
+  .g .quien.jp { color:var(--soft); }
+  .g .frase { font-style:italic; }
+  .g .espera { font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--soft); white-space:nowrap; }
+  .g .tag { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.05em; padding:2px 7px; border:1px solid; }
+  .g .ok { color:var(--ok); } .g .bad { color:var(--bad); } .g .new { color:var(--new); }
+  .g .dec { font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--blue); white-space:nowrap; }
+  .g ul { margin:6px 0; padding-left:20px; }
+  .g .nota { color:var(--soft); font-size:13.5px; margin-top:8px; }
+  @media print { .g { padding:0; } .g .bloque { break-inside:avoid; } }
+</style>
+</head>
+<body style="margin:0">
+<div class="g">
+  <div class="mono">Tesis de grado · Udelar · Sesión de validación</div>
+  <h1>Guion de la reunión</h1>
+
+  <div class="lead">Las mismas frases para todos. Se leen tal cual, de a una, y se espera la tarjeta.</div>
+
+  <h2><b>1</b><span class="mono" style="color:inherit">Cómo va</span></h2>
+  <div class="tramos">
+    <div><strong>Guion</strong><span>5 min · frases fijas</span></div>
+    <div><strong>Tramo libre</strong><span>3 min · lo que quieran</span></div>
+    <div><strong>Acta y encuesta</strong><span>al final</span></div>
+  </div>
+
+  <h2><b>2</b><span class="mono" style="color:inherit">Los roles</span></h2>
+  <div class="roles">
+    <div><strong>Cliente</strong><br><span>Lee las frases y decide.</span></div>
+    <div><strong>Jefe de proyecto</strong><br><span>Pregunta.</span></div>
+  </div>
+
+  <h2><b>3</b><span class="mono" style="color:inherit">El guion</span></h2>
+  <div class="mono" style="margin-bottom:4px">⏳ esperar la tarjeta, unos 10 segundos</div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #1</span><span class="tag ok">CONFORME</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Una orden cerrada no se vuelve a abrir."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien"></span><span class="nota" style="margin:0">Ya estaba acordado. No hay que responder.</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #2</span><span class="tag bad">CONFLICTO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Los feriados no se tienen que contar para las órdenes de trabajo planificadas."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"Nos marca un conflicto. ¿Qué hacemos?"</span><span></span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Cambiémoslo."</span><span class="dec">→ cambiar</span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #3</span><span class="tag bad">CONFLICTO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Las órdenes que genera una planificación entran sin validar, para que alguien las revise."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Lo dejamos como está en el acta?"</span><span></span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"La tres, mantenela."</span><span class="dec">→ mantener</span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #4</span><span class="tag new">NO CONTEMPLADO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que una orden de trabajo pueda tener archivos asociados, como manuales o fichas técnicas."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Agregalo como nuevo."</span><span class="dec">→ agregar</span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #5</span><span class="tag new">NO CONTEMPLADO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Me gustaría que el sistema avise cuando una orden lleva más de un mes abierta."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Eso lo vemos ahora o más adelante?"</span><span></span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"La cinco, dejala pendiente."</span><span class="dec">→ pendiente</span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Tarjeta #6</span><span class="tag bad">CONFLICTO</span></header>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Cuando una orden pasa a en compras, quiero cargar ahí la factura del proveedor."</span><span class="espera">⏳</span></div>
+    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Y eso cómo lo ves?"</span><span></span></div>
+    <div class="linea"><span class="quien">Cliente</span><span class="frase">"No, eso no va, descartalo."</span><span class="dec">→ descartar</span></div>
+  </div>
+
+  <p class="nota">Si una tarjeta sale con otro número, digan el número que ven.</p>
+
+  <h2><b>4</b><span class="mono" style="color:inherit">Tramo libre</span></h2>
+  <p style="margin:0 0 4px">Salgan del guion. Digan lo que quieran, incluso traten de confundirlo. Por ejemplo:</p>
+  <ul>
+    <li>Simplificar los estados, las prioridades o los avisos por correo.</li>
+    <li>Decidir sobre una tarjeta vieja por su número.</li>
+    <li>Corregirse a mitad de frase.</li>
+    <li>Reabrir una decisión: <span class="frase">"Reabrí el 3."</span></li>
+    <li>No estar de acuerdo entre ustedes.</li>
+  </ul>
+
+  <h2><b>5</b><span class="mono" style="color:inherit">Al final</span></h2>
+  <p style="margin:0">Se cierra la reunión, miramos juntos el acta y después completan la encuesta.</p>
+</div>
+</body>
+</html>

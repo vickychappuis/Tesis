@@ -370,3 +370,4 @@
 
 - Foco acordado (call del 17/12): plan de pruebas, guion sencillo de la sesión con usuarios, videos y contactar participantes
 - Decisión (20/12): no se graban videos del prototipo; quedan grabadas las sesiones de validación
+- Guion de la sesión (20/12): seis frases fijas siguiendo el tutorial, tramo libre y encuesta; probado contra la app (`sprint 29/GUION_SESION.md`, hoja para participantes en `sprint 29/guion_participantes.html`)
