@@ -388,3 +388,5 @@
 ## Sprint 30 — 22 dic → sin call fija (Daniel de licencia del 30/12 al 17/1)
 
 - Foco acordado (call del 21/12): mejoras mínimas al prototipo, guion ajustado, documento único para el participante, formulario de la encuesta, plan de pruebas y contactar participantes
+- Guion ajustado con la devolución de la sesión del 21/12: el participante es el Cliente, quien modera conduce y cierra cada pedido por número; simulado sin audio
+- Lista de fallas de la sesión y mejoras mínimas, en el repo del prototipo

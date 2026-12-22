@@ -36,8 +36,8 @@ Dos tramos el mismo día: antes y después de la sesión de prueba (`sprint 29/A
 
 ## Próximos pasos (sprint 30)
 
-- [ ] Lista de lo que salió mal en la sesión y mejoras mínimas al prototipo.
-- [ ] Ajustar el guion con la devolución.
+- [x] Lista de lo que salió mal en la sesión y mejoras mínimas al prototipo: `evaluacion/SESION_2112_MEJORAS.md` en el repo del prototipo. Falta implementar las mejoras.
+- [x] Ajustar el guion con la devolución: `sprint 29/guion/GUION_SESION.md` y hoja del participante.
 - [ ] Un solo documento para el participante: idea general, tutorial y guion. Video corto si hace falta.
 - [ ] Armar el formulario de la encuesta.
 - [ ] Mandar todo a Daniel para el visto bueno.

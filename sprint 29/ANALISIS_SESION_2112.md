@@ -1,6 +1,6 @@
 # Análisis de la sesión de prueba del 21/12
 
-**Qué es:** la primera sesión del prototipo por Google Meet con personas, comparada frase por frase con el guion (`sprint 29/guion/GUION_SESION.md`).
+**Qué es:** la primera sesión del prototipo por Google Meet con personas, comparada frase por frase con el guion de ese día (la versión del 20/12 de `sprint 29/guion/GUION_SESION.md`).
 
 **Datos:** sesión fae3a30d, 21/12/2026, 8:30 a 8:40. Tres personas: Cliente, Jefe de proyecto (JP, la moderadora con el micrófono abierto) y un oyente. 133 renglones transcriptos, 13 tarjetas, 5 decisiones.
 

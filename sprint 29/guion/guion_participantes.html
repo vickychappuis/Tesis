@@ -35,7 +35,7 @@
   .g .dec { font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--blue); white-space:nowrap; }
   .g ul { margin:6px 0; padding-left:20px; }
   .g .nota { color:var(--soft); font-size:13.5px; margin-top:8px; }
-  @page { margin:12mm 14mm; } @media print { .g { padding:0; font-size:14px; } .g .bloque { break-inside:avoid; } }
+  @page { margin:12mm 14mm; } @media print { .g { padding:0; font-size:13px; line-height:1.35; } .g .bloque { break-inside:avoid; margin:5px 0; } .g .linea { padding:3px 14px; } .g .bloque header { padding:3px 14px; } .g h1 { font-size:24px; margin:4px 0 10px; } .g h2 { margin:13px 0 6px; padding-bottom:4px; } .g .lead { padding:9px 14px; } .g .tramos div { padding:7px 14px; } .g ul { margin:4px 0; } }
 </style>
 </head>
 <body style="margin:0">
@@ -43,78 +43,94 @@
   <div class="mono">Tesis de grado · Udelar · Sesión de validación</div>
   <h1>Guion de la reunión</h1>
 
-  <div class="lead">Las mismas frases para todos. Se leen tal cual, de a una, y se espera la tarjeta.</div>
+  <div class="lead">Es una reunión, no una lectura. Cada pedido se dice con tus palabras, entero y en una sola frase.</div>
 
   <h2><b>1</b><span class="mono" style="color:inherit">Cómo va</span></h2>
   <div class="tramos">
-    <div><strong>Guion</strong><span>5 min · frases fijas</span></div>
-    <div><strong>Tramo libre</strong><span>3 min · lo que quieran</span></div>
+    <div><strong>Seis pedidos</strong><span>6 min · uno por vez</span></div>
+    <div><strong>Un pedido tuyo</strong><span>1 min · lo que quieras</span></div>
     <div><strong>Acta y encuesta</strong><span>al final</span></div>
   </div>
 
-  <h2><b>2</b><span class="mono" style="color:inherit">Los roles</span></h2>
+  <h2><b>2</b><span class="mono" style="color:inherit">Tu rol</span></h2>
   <div class="roles">
-    <div><strong>Cliente</strong><br><span>Lee las frases y decide.</span></div>
-    <div><strong>Jefe de proyecto</strong><br><span>Pregunta.</span></div>
+    <div><strong>Vos: Cliente</strong><br><span>Pedís y decidís.</span></div>
+    <div><strong>La moderadora: Jefe de proyecto</strong><br><span>Conduce y pregunta.</span></div>
   </div>
 
-  <h2><b>3</b><span class="mono" style="color:inherit">El guion</span></h2>
-  <div class="mono" style="margin-bottom:4px">⏳ esperar la tarjeta, unos 10 segundos</div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #1</span><span class="tag ok">CONFORME</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Una orden cerrada no se vuelve a abrir."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien"></span><span class="nota" style="margin:0">Ya estaba acordado. No hay que responder.</span><span></span></div>
-  </div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #2</span><span class="tag bad">CONFLICTO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Ya no queremos recibir pedidos por la web."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"Nos marca un conflicto. ¿Qué hacemos?"</span><span></span></div>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Cambiémoslo."</span><span class="dec">→ cambiar</span></div>
-  </div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #3</span><span class="tag bad">CONFLICTO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Que haya dos prioridades nomás: urgente y normal."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Lo dejamos como está?"</span><span></span></div>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"La tres, mantenela."</span><span class="dec">→ mantener</span></div>
-  </div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #4</span><span class="tag new">NO CONTEMPLADO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que se pueda pedir también por WhatsApp."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Agregalo como nuevo."</span><span class="dec">→ agregar</span></div>
-  </div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #5</span><span class="tag new">NO CONTEMPLADO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Que el aviso por correo también le llegue a quien pidió por teléfono."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Eso lo vemos ahora o más adelante?"</span><span></span></div>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"La cinco, dejala pendiente."</span><span class="dec">→ pendiente</span></div>
-  </div>
-
-  <div class="bloque">
-    <header><span class="mono">Tarjeta #6</span><span class="tag new">NO CONTEMPLADO</span></header>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"Quiero que en el pedido se pueda adjuntar una foto del problema."</span><span class="espera">⏳</span></div>
-    <div class="linea"><span class="quien jp">Jefe de proyecto</span><span class="frase">"¿Y eso cómo lo ves?"</span><span></span></div>
-    <div class="linea"><span class="quien">Cliente</span><span class="frase">"No, eso no va, descartalo."</span><span class="dec">→ descartar</span></div>
-  </div>
-
-  <p class="nota">Si una tarjeta sale con otro número, digan el número que ven.</p>
-
-  <h2><b>4</b><span class="mono" style="color:inherit">Tramo libre</span></h2>
-  <p style="margin:0 0 4px">Salgan del guion. Digan lo que quieran, incluso traten de confundirlo. Por ejemplo:</p>
+  <h2><b>3</b><span class="mono" style="color:inherit">Las reglas</span></h2>
   <ul>
-    <li>Simplificar los estados, las prioridades o los avisos por correo.</li>
-    <li>Decidir sobre una tarjeta vieja por su número.</li>
-    <li>Corregirse a mitad de frase.</li>
-    <li>Reabrir una decisión: <span class="frase">"Reabrí el 3."</span></li>
-    <li>No estar de acuerdo entre ustedes.</li>
+    <li>El pedido va <strong>entero, en una sola frase</strong>. Si no te sale, leé el ejemplo: vale igual.</li>
+    <li>Después del pedido, <strong>silencio hasta que salga la tarjeta</strong>: unos 10 segundos.</li>
+    <li>Si te equivocás, no te corrijas: esperá la tarjeta y se resuelve.</li>
+    <li>Todo lo que decís en voz alta entra a la reunión. Las dudas sobre la pantalla, escritas en el chat.</li>
+    <li>Mirá la pantalla compartida. Las tarjetas también salen en el chat.</li>
   </ul>
 
-  <h2><b>5</b><span class="mono" style="color:inherit">Al final</span></h2>
-  <p style="margin:0">Se cierra la reunión, miramos juntos el acta y después completan la encuesta.</p>
+  <h2><b>4</b><span class="mono" style="color:inherit">Tus pedidos</span></h2>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 1</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Confirmás algo que ya estaba acordado</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Una orden cerrada no se vuelve a abrir."</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 2</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Ya no querés recibir pedidos por la web</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Ya no queremos recibir pedidos por la web."</span><span></span></div>
+    <div class="linea"><span class="quien jp">Tu postura</span><span>Lo querés igual, diga lo que diga lo escrito.</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 3</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Querés bajar a dos prioridades</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Que haya dos prioridades nomás: urgente y normal."</span><span></span></div>
+    <div class="linea"><span class="quien jp">Tu postura</span><span>Si lo escrito dice otra cosa, preferís no tocarlo.</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 4</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Querés que también se pueda pedir por WhatsApp</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Quiero que se pueda pedir también por WhatsApp."</span><span></span></div>
+    <div class="linea"><span class="quien jp">Tu postura</span><span>Lo querés.</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 5</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Querés que el aviso por correo llegue también a quien pidió por teléfono</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Que el aviso por correo también le llegue a quien pidió por teléfono."</span><span></span></div>
+    <div class="linea"><span class="quien jp">Tu postura</span><span>No es urgente: puede esperar a la próxima reunión.</span><span></span></div>
+  </div>
+
+  <div class="bloque">
+    <header><span class="mono">Pedido 6</span><span class="espera">⏳ esperar la tarjeta</span></header>
+    <div class="linea"><span class="quien">Qué querés</span><span>Querés adjuntar una foto al pedido</span><span></span></div>
+    <div class="linea"><span class="quien jp">Por ejemplo</span><span class="frase">"Me gustaría que al hacer el pedido se pueda adjuntar una foto del problema."</span><span></span></div>
+    <div class="linea"><span class="quien jp">Tu postura</span><span>Lo pensás mejor: no vale la pena.</span><span></span></div>
+  </div>
+
+  <h2><b>5</b><span class="mono" style="color:inherit">Cómo decidir</span></h2>
+  <p style="margin:0 0 4px">Cuando sale la tarjeta, la moderadora pregunta qué hacemos. Contestás en voz alta, con tus palabras. Por ejemplo:</p>
+  <div class="bloque">
+    <header><span class="mono">Si la tarjeta dice</span><span class="tag bad">CONFLICTO</span></header>
+    <div class="linea"><span class="quien">Mantener</span><span class="frase">"Dejemos lo escrito."</span><span></span></div>
+    <div class="linea"><span class="quien">Cambiar</span><span class="frase">"Cambiémoslo por lo pedido."</span><span></span></div>
+    <div class="linea"><span class="quien">Pendiente</span><span class="frase">"Dejémosla para la próxima."</span><span></span></div>
+  </div>
+  <div class="bloque">
+    <header><span class="mono">Si la tarjeta dice</span><span class="tag new">NO CONTEMPLADO</span></header>
+    <div class="linea"><span class="quien">Agregar</span><span class="frase">"Agreguémosla."</span><span></span></div>
+    <div class="linea"><span class="quien">Descartar</span><span class="frase">"Descartémosla."</span><span></span></div>
+    <div class="linea"><span class="quien">Pendiente</span><span class="frase">"Dejémosla para la próxima."</span><span></span></div>
+  </div>
+  <p class="nota">Si la tarjeta dice <span class="tag ok">CONFORME</span>, ya estaba acordado: no hay que responder.</p>
+
+  <h2><b>6</b><span class="mono" style="color:inherit">Un pedido tuyo</span></h2>
+  <p style="margin:0">Pedí lo que quieras sobre las órdenes de trabajo. También podés cambiar de opinión sobre algo ya decidido: <span class="frase">"Reabrí la tres."</span></p>
+
+  <h2><b>7</b><span class="mono" style="color:inherit">Al final</span></h2>
+  <p style="margin:0">La moderadora cierra la reunión, miramos juntos el acta y después completás la encuesta.</p>
 </div>
 </body>
 </html>
